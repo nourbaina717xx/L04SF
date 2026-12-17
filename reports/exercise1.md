@@ -1,10 +1,19 @@
 # Bug reports for exercise1.py
 
-Line: 2
-Problem: The docstring says "true for even numbers", which is correct, but the function does not specify what to do for negative numbers or zero. However, the implementation `n % 2 == 0` correctly handles negative numbers (e.g., -4 % 2 == 0), so the function is actually correct. There is no bug here.
+## Bug report 1
+Line: 3
+Problem: The function returns True for odd numbers instead of even numbers.
+Example: is_even(4) returns False instead of True.
+Fix: return n % 2 == 0
 
-Line: 12
-Problem: The docstring says "twice the number n", which is correct, and the implementation `n * 2` correctly computes twice the number. There is no bug here.
+## Bug report 2
+Line: 13
+Problem: The function adds 2 instead of multiplying by 2.
+Example: double(5) returns 7 instead of 10.
+Fix: return n * 2
 
-Line: 6
-Problem: The docstring says "area of a rectangle", which is correct, and the implementation `width * height` correctly computes the area. There is no bug here.
+## Bug report 3
+Line: 8
+Problem: The function adds width and height instead of multiplying them.
+Example: rectangle_area(5, 3) returns 8 instead of 15.
+Fix: return width * height
